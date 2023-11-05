@@ -34,5 +34,23 @@ Gdy moduł nie jest rozpoznawalny jako aplikacja dostępna w systemie:\
 `python3 -m pydoc -w MojModul/MojaKlasa`
 ## Wynik
 
+# Narzędzie Sphinx
+Link: [https://www.sphinx-doc.org/en/master/usage/quickstart.html](https://www.sphinx-doc.org/en/master/usage/quickstart.html)
+## Instalacja
+To narzędzie jest dostępne jako moduł do instalacji z managera pakietów `pip` przez społeczność Python'a
+```
+pip install sphinx
+```
+```
+python3 -m pip install sphinx
+```
+## Użycie
+`./phpDocumentator -d katalogKlas mojaDokumentacja`
+## Wynik
 
-
+# Autor
+**4TP Krzysztof Solarczyk**
+* E-mail: krzysztof.solarczyk@zsegw.pl
+* Phone: 789-456-123
+* School: ZSE, room 201, 2-floor
+* Link RtD: 
