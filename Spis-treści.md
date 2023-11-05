@@ -1,7 +1,7 @@
-
+**Spis treści**\
 Narzędzia offline do tworzenia dokumentacji:
 1. `JavaDoc` dla języka `Java` tworzy witrynę dokumentacji
-2. `PyDoc` dla języka 'Python' tworzy dokument HTML lub Python'owski plik pomocy terminalowej
+2. `PyDoc` dla języka `Python` tworzy dokument HTML lub Python'owski plik pomocy terminalowej
 3. `Sphinx` dla języka `Python` tworzy witrynę dokumentacji
 4. `phpDocumentator` dla języka `PHP` tworzy witrynę dokumentacji 
 
@@ -12,7 +12,7 @@ To narzędzie jest dostarczane wraz z `JDK` przez firmę Oracle
 ## Użycie
 `javadoc [packages|source-files] [options][@files]`\
 `javadoc MojaKlasa.java`\
-`javadoc *.java`\
+`javadoc *.java`
 ## Wynik
 
 # Narzędzie PyDoc
@@ -44,6 +44,16 @@ pip install sphinx
 ```
 python3 -m pip install sphinx
 ```
+## Użycie
+`sphinx-quickstart`\
+`sphinx-build -b [format] [sourcedir] [builddir]`\
+`sphinx-build -b html katalogKlas mojaDokumentacja`\
+## Wynik
+
+# Narzędzie phpDocumentator
+Link: [ https://www.phpdoc.org/]( https://www.phpdoc.org/)
+## Instalacja
+To narzędzie jest dostępne do pobrania jako PHParchiwum `pip` przez społeczność PHP
 ## Użycie
 `./phpDocumentator -d katalogKlas mojaDokumentacja`
 ## Wynik
