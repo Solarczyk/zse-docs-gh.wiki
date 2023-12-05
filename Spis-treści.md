@@ -14,6 +14,7 @@ To narzędzie jest dostarczane wraz z `JDK` przez firmę Oracle
 `javadoc MojaKlasa.java`\
 `javadoc *.java`
 ## Wynik
+![javadoc](https://github.com/Solarczyk/zse-docs-gh/assets/100097010/a9582de1-c4ae-4ce5-b49f-cada2d24c490)
 
 # Narzędzie PyDoc
 Link: [https://docs.python.org/3/library/pydoc.html](https://docs.python.org/3/library/pydoc.html)
@@ -33,6 +34,7 @@ Gdy moduł nie jest rozpoznawalny jako aplikacja dostępna w systemie:\
 `python3 -m pydoc -w MojaKlasa`\
 `python3 -m pydoc -w MojModul/MojaKlasa`
 ## Wynik
+![pydoc](https://github.com/Solarczyk/zse-docs-gh/assets/100097010/7a6f78fb-546b-4972-8282-ce882b20c134)
 
 # Narzędzie Sphinx
 Link: [https://www.sphinx-doc.org/en/master/usage/quickstart.html](https://www.sphinx-doc.org/en/master/usage/quickstart.html)
@@ -49,6 +51,8 @@ python3 -m pip install sphinx
 `sphinx-build -b [format] [sourcedir] [builddir]`\
 `sphinx-build -b html katalogKlas mojaDokumentacja`\
 ## Wynik
+![sphinx](https://github.com/Solarczyk/zse-docs-gh/assets/100097010/9b353dfe-e285-4b72-9907-a3c25cfba67d)
+
 
 # Narzędzie phpDocumentator
 Link: [ https://www.phpdoc.org/]( https://www.phpdoc.org/)
