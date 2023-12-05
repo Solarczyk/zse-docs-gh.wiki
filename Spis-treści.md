@@ -61,6 +61,7 @@ To narzędzie jest dostępne do pobrania jako PHParchiwum `pip` przez społeczno
 ## Użycie
 `./phpDocumentator -d katalogKlas mojaDokumentacja`
 ## Wynik
+![documentor](https://github.com/Solarczyk/zse-docs-gh/assets/100097010/a02faac6-eab5-4c61-857a-24a805584862)
 
 # Autor
 **4TP Krzysztof Solarczyk**
